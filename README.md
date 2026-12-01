@@ -1,4 +1,4 @@
-# HourLock — Setup Guide
+# HourLock — An app to stop doomscrolling
 
 > **HourLock** limits usage of specific apps (default: Instagram) to a configurable number of minutes per rolling clock hour. It works entirely offline — no data ever leaves your device.
 
